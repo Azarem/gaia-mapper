@@ -1,8 +1,12 @@
 # Gaia Mapper
 
+> **This editor has moved.** The map editor is developed at [GaiaLabsDev/mapper](https://github.com/GaiaLabsDev/mapper) and runs at **https://gaialabsdev.github.io/mapper/**. It opens your own ROM in the browser and holds no game data. Its [user guide](https://github.com/GaiaLabsDev/mapper/blob/main/docs/guide.md) replaces the guide below.
+>
+> This repository is kept for its history. Its page only points to the new address, and `payload.zip` is no longer part of it or of its site. What follows describes the old editor.
+
 Browser-based SNES tileset and tilemap editor for Illusion of Gaia and other Quintet-engine games. Built with vanilla TypeScript, HTML5 Canvas 2D, and zero UI frameworks.
 
-**[Live Editor](https://azarem.github.io/gaia-mapper/)** · **[Documentation](docs/)** · **[GitHub](https://github.com/Azarem/gaia-mapper)**
+**[New editor](https://gaialabsdev.github.io/mapper/)** · **[Documentation](docs/)** · **[GitHub](https://github.com/Azarem/gaia-mapper)**
 
 ## Table of Contents
 
